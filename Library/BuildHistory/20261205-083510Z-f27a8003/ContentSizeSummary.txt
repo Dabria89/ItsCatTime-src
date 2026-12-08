@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Serialized File count                      3
+Resource file count                        3
+Object count                            6665
+Serialized Files                       3.8 mb	  22.1%
+Serialized Files Headers             206.3 kb	   1.2%
+Resource data (Texture,Audio...)      13.6 mb	  77.9%
+Total build size                      17.4 mb
+
+Largest Types:
+    12.6 mb	  72.3% Mesh
+     2.8 mb	  16.2% Texture2D
+   512.2 kb	   2.9% Cubemap
+   373.2 kb	   2.1% TextAsset
+   243.2 kb	   1.4% MeshRenderer
+
+Largest Assets:
+     2.8 mb	  16.0% Assets/_Game/Scenes/ItsCatTime.unity
+     1.0 mb	   5.9% Resources/unity_builtin_extra
+   256.2 kb	   1.4% Assets/_Game/UI/CatTheme.tss
+-------------------------------------------------------------------------------

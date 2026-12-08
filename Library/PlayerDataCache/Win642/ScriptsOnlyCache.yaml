@@ -1,0 +1,281 @@
+ScriptsOnlyBuild:
+  usedScripts:
+    Assembly-CSharp.dll:
+    - ItsCatTime.Core.BuildPad
+    - ItsCatTime.Core.CameraRig
+    - ItsCatTime.Core.Economy
+    - ItsCatTime.Core.GameManager
+    - ItsCatTime.Core.InputController
+    - ItsCatTime.Core.PathRoute
+    - ItsCatTime.Core.WaveSpawner
+    - ItsCatTime.Data.EnemyDefinition
+    - ItsCatTime.Data.TowerDefinition
+    - ItsCatTime.Data.WaveSet
+    - ItsCatTime.UI.GameUI
+    - ItsCatTime.Visuals.Pulse
+    - ItsCatTime.Visuals.VisualLibrary
+    Unity.Rider.Editor.dll:
+    - Packages.Rider.Editor.UnitTesting.CallbackData
+    UnityEditor.TestRunner.dll:
+    - UnityEditor.TestTools.TestRunner.Api.CallbacksHolder
+    - UnityEditor.TestTools.TestRunner.Api.TestRunnerApi
+    - UnityEditor.TestTools.TestRunner.CommandLineTest.RunData
+    - UnityEditor.TestTools.TestRunner.TestListCacheData
+    - UnityEditor.TestTools.TestRunner.TestRun.TestJobDataHolder
+  serializedClasses:
+    Assembly-CSharp:
+    - ItsCatTime.Data.TowerTierStats
+    - ItsCatTime.Data.WaveData
+    - ItsCatTime.Data.WaveEntry
+    UnityEngine.CoreModule:
+    - UnityEngine.Color
+    - UnityEngine.Vector2Int
+    - UnityEngine.Vector3
+    UnityEngine.UIElementsModule:
+    - UnityEngine.UIElements.DynamicAtlasSettings
+    - UnityEngine.UIElements.Specificity
+    - UnityEngine.UIElements.StyleComplexSelector
+    - UnityEngine.UIElements.StyleProperty
+    - UnityEngine.UIElements.StyleRule
+    - UnityEngine.UIElements.StyleSelector
+    - UnityEngine.UIElements.StyleSelectorPart
+    - UnityEngine.UIElements.StyleSheet/ImportStruct
+    - UnityEngine.UIElements.StyleSheets.Dimension
+    - UnityEngine.UIElements.StyleSheets.ResourcePath
+    - UnityEngine.UIElements.StyleSheets.ScalableImage
+    - UnityEngine.UIElements.StyleValueHandle
+    - UnityEngine.UIElements.VisualElement/UxmlSerializedData
+    - UnityEngine.UIElements.VisualElementAsset
+  methodsToPreserve: []
+  sceneClasses:
+    Assets/_Game/Scenes/ItsCatTime.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 51b11d899daac514d864ac7f4deee2e0, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: eef1cdfe4b8f45f43b1c9ce8b3963d40, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: b134a33217f1d0b46850dde2a1a91817, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 132341aff50e2bc48800bef37b8fa5e8, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: faeb9e284aca19f45bc21280fd0cb6cb, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 9e329a7559a174f45a2a76157f985767, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 13e6f49705604f64383900f8f626f22c, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 6a38d836426adc848b0f11023ca7f2c5, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 5290067d1295179479276dfb01497486, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 6c3f230e2fb2f7f43ac0857af5300709, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: cc68d2cae48b94a40b694ab7e5c00fe8, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: 26b7e6d415cbe04448bb53d062777f44, type: 3}
+    - Class: 114
+      Script: {fileID: 11500000, guid: d91bf48172576b04b8f205442f1b2ae9, type: 3}
+    - Class: 114
+      Script: {fileID: 19101, guid: 0000000000000000e000000000000000, type: 0}
+    - Class: 114
+      Script: {fileID: 11998, guid: 0000000000000000e000000000000000, type: 0}
+    - Class: 114
+      Script: {fileID: 19202, guid: 0000000000000000e000000000000000, type: 0}
+    - Class: 114
+      Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+    - Class: 114
+      Script: {fileID: 11995, guid: 0000000000000000e000000000000000, type: 0}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+  scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: 8ef7cced253d9a91e0f7f97ad9df25f3
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: ShockwaveFx
+  - hash:
+      serializedVersion: 2
+      Hash: 26769451d5f09ec17479836be95c7c96
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: BuildPad
+  - hash:
+      serializedVersion: 2
+      Hash: 5fa942d219e7f8be2f0b449299acf5b8
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: Spinner
+  - hash:
+      serializedVersion: 2
+      Hash: 70a0d5f493a2c01521566c9fa70c328f
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: CatRig
+  - hash:
+      serializedVersion: 2
+      Hash: fab52858e72b4e8f4302a14bfd0c3d02
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Data
+    className: TowerDefinition
+  - hash:
+      serializedVersion: 2
+      Hash: 9a2a7d3dce486355ef336f5a6b6b777c
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: CameraRig
+  - hash:
+      serializedVersion: 2
+      Hash: bcb199776ad746751465d618fecd385d
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Enemies
+    className: Enemy
+  - hash:
+      serializedVersion: 2
+      Hash: a8e964cc5fa4c65812113462758d850a
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: PathRoute
+  - hash:
+      serializedVersion: 2
+      Hash: 1274c48de3abc75de985c03932e2c2da
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Towers
+    className: Projectile
+  - hash:
+      serializedVersion: 2
+      Hash: eb59781510c732a178e0bcf3e4843248
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: RangeIndicator
+  - hash:
+      serializedVersion: 2
+      Hash: 538883c180f1b26ff18c8382b4d0f394
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: GameManager
+  - hash:
+      serializedVersion: 2
+      Hash: e4bf06a47d9afd8988cb20e7f4dd1f0a
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: HumanRig
+  - hash:
+      serializedVersion: 2
+      Hash: 9795c4f03060b97dd452e0128a6e2346
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: VisualLibrary
+  - hash:
+      serializedVersion: 2
+      Hash: 448a9ace483fdea3212dde8af1f743e7
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.UI
+    className: GameUI
+  - hash:
+      serializedVersion: 2
+      Hash: b93ad65aec3893b2bc24b31512735240
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: WaveSpawner
+  - hash:
+      serializedVersion: 2
+      Hash: 84efb861498315e6193a99902bb757e1
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Data
+    className: EnemyDefinition
+  - hash:
+      serializedVersion: 2
+      Hash: 2cd0a665a9b88fd26d96836f1128e452
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: Economy
+  - hash:
+      serializedVersion: 2
+      Hash: b0106439db36e75f4f98787339f190f8
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Data
+    className: WaveSet
+  - hash:
+      serializedVersion: 2
+      Hash: 1d17bf32d050f7fc720210ed9c8f5c1c
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: Pulse
+  - hash:
+      serializedVersion: 2
+      Hash: d3169d6de9b32073261240b45cda746a
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Towers
+    className: Tower
+  - hash:
+      serializedVersion: 2
+      Hash: eeb61034ab65d152e3c22a8b7d3c74fc
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Audio
+    className: AudioDirector
+  - hash:
+      serializedVersion: 2
+      Hash: 44e5e1b9f183ea41b3ad9d4fe6ec0acf
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: Orbiter
+  - hash:
+      serializedVersion: 2
+      Hash: f4368e54d935f49e9294eaaa57a74197
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: HealthBar
+  - hash:
+      serializedVersion: 2
+      Hash: 08685ef2f7cfad2d4523af11b5829eb3
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Core
+    className: InputController
+  - hash:
+      serializedVersion: 2
+      Hash: 7fae59b0ce5cee90a4006137e8a6ad7a
+    assemblyName: Assembly-CSharp
+    namespaceName: ItsCatTime.Visuals
+    className: LineFader
+  platform: 19
+  scenePathNames:
+  - Assets/_Game/Scenes/ItsCatTime.unity
+  nativeClasses: 000000003000000012000000820000001c0000001b000000150000000600000031000000730000000900000081000000d50000000d000000c0a219270b000000370000007e0000000f1baa530a05df37130000007bce860a8d0000002f000000740000005e0000002c0100009300000005000000620000001e0000004e00000004000000010000002b000000c4000000170000001400000019000000210000006c000000020000007200000053000000590000008000000038000000410000009d0000000300000008000000680000007de237150f010000i
+  playerPath: C:/Users/WhiteHorizon/Documents/Project/gamedewwy/Builds/ItsCatTime/ItsCatTime.exe

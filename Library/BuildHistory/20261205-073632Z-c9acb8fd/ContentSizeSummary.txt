@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Serialized File count                      3
+Resource file count                        2
+Object count                             271
+Serialized Files                     640.2 kb	  15.9%
+Serialized Files Headers               9.6 kb	   0.2%
+Resource data (Texture,Audio...)       3.3 mb	  84.1%
+Total build size                       3.9 mb
+
+Largest Types:
+     2.8 mb	  71.6% Texture2D
+   512.2 kb	  12.7% Cubemap
+   373.2 kb	   9.2% TextAsset
+   122.9 kb	   3.0% MonoBehaviour
+   111.3 kb	   2.8% Shader
+
+Largest Assets:
+  1000.5 kb	  24.8% Resources/unity_builtin_extra
+   256.2 kb	   6.3% Assets/UI Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss
+-------------------------------------------------------------------------------

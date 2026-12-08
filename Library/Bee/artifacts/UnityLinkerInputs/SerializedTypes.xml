@@ -1,0 +1,28 @@
+<linker>
+	<assembly fullname="Assembly-CSharp">
+		<type fullname="ItsCatTime.Data.TowerTierStats" preserve="nothing" serialized="true"/>
+		<type fullname="ItsCatTime.Data.WaveData" preserve="nothing" serialized="true"/>
+		<type fullname="ItsCatTime.Data.WaveEntry" preserve="nothing" serialized="true"/>
+	</assembly>
+	<assembly fullname="UnityEngine.CoreModule">
+		<type fullname="UnityEngine.Color" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true"/>
+	</assembly>
+	<assembly fullname="UnityEngine.UIElementsModule">
+		<type fullname="UnityEngine.UIElements.DynamicAtlasSettings" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.Specificity" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleComplexSelector" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleProperty" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleRule" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSelector" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSelectorPart" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSheet/ImportStruct" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSheets.Dimension" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSheets.ResourcePath" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleSheets.ScalableImage" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.StyleValueHandle" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.VisualElement/UxmlSerializedData" preserve="nothing" serialized="true"/>
+		<type fullname="UnityEngine.UIElements.VisualElementAsset" preserve="nothing" serialized="true"/>
+	</assembly>
+</linker>

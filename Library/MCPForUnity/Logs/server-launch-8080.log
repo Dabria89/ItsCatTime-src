@@ -1,0 +1,206 @@
+
+
++-----------------------------------------------------------------------------+
+|                                                                             |
+|                                                                             |
+|                        \u2584\u2580\u2580 \u2584\u2580\u2588 \u2588\u2580\u2580 \u2580\u2588\u2580 \u2588\u2580\u2584\u2580\u2588 \u2588\u2580\u2580 \u2588\u2580\u2588                        |
+|                        \u2588\u2580  \u2588\u2580\u2588 \u2584\u2584\u2588  \u2588  \u2588 \u2580 \u2588 \u2588\u2584\u2584 \u2588\u2580\u2580                        |
+|                                                                             |
+|                                                                             |
+|                                                                             |
+|                               FastMCP 3.4.13                                |
+|                            https://gofastmcp.com                            |
+|                                                                             |
+|                \U0001f5a5  Server:      mcp-for-unity-server, 3.4.13                 |
+|                \U0001f680 Deploy free: https://horizon.prefect.io                   |
+|                                                                             |
++-----------------------------------------------------------------------------+
++-----------------------------------------------------------------------------+
+|                         \U0001f389 Update available: 4.2.7                          |
+|                     Run: pip install --upgrade fastmcp                      |
++-----------------------------------------------------------------------------+
+
+
+[12/08/26 15:01:12] INFO     Starting MCP server               transport.py:361
+                             'mcp-for-unity-server' with                       
+                             transport 'http' on                               
+                             http://127.0.0.1:8080/mcp                         
+INFO:     Started server process [31704]
+INFO:     Waiting for application startup.
+2026-12-08 15:01:12,261 - mcp.server.streamable_http_manager - INFO - StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63366 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:01:12,485 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:01:12,510 - transport.plugin_hub - INFO - Registered 36 tools for session 2eb3e4e0-39f3-4122-a3d2-9dc89fcf652f
+2026-12-08 15:01:12,510 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:01:21,274 - transport.plugin_hub - INFO - Plugin session 2eb3e4e0-39f3-4122-a3d2-9dc89fcf652f disconnected (1005)
+2026-12-08 15:20:00,978 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 7abc3ebe4ccd473ca86870f989653b63
+INFO:     127.0.0.1:62430 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62430 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62430 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62449 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:20:03,769 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:20:03,798 - transport.plugin_hub - INFO - Registered 36 tools for session cefd7ade-6f25-42e5-93e4-37803d55721e
+2026-12-08 15:20:03,798 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:20:03,799 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62431 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:21:35,651 - transport.plugin_hub - INFO - Plugin session cefd7ade-6f25-42e5-93e4-37803d55721e disconnected (1005)
+INFO:     127.0.0.1:59598 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:21:39,710 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:21:39,885 - transport.plugin_hub - INFO - Registered 36 tools for session c96bdc5b-29a3-440e-befc-b5027b5135ed
+2026-12-08 15:21:39,885 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:21:39,885 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:59599 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59599 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59599 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62641 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62678 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:24:19,667 - transport.plugin_hub - INFO - Plugin session c96bdc5b-29a3-440e-befc-b5027b5135ed disconnected (1005)
+INFO:     127.0.0.1:49475 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:24:21,595 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:24:21,625 - transport.plugin_hub - INFO - Registered 36 tools for session aba72424-39f0-45fb-bf6d-a5d618e050f8
+2026-12-08 15:24:21,626 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:24:21,626 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:49476 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49476 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49476 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:24:23,656 - transport.plugin_hub - INFO - Plugin session aba72424-39f0-45fb-bf6d-a5d618e050f8 disconnected (1005)
+INFO:     127.0.0.1:49478 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:24:26,494 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:24:26,523 - transport.plugin_hub - INFO - Registered 36 tools for session 40e7c4bc-345c-44fa-a243-964cc9719be5
+2026-12-08 15:24:26,523 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:24:26,523 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:49479 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49479 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49479 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50127 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:28:10,888 - transport.plugin_hub - INFO - Plugin session 40e7c4bc-345c-44fa-a243-964cc9719be5 disconnected (1005)
+INFO:     127.0.0.1:58935 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58964 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:28:24,848 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:28:24,872 - transport.plugin_hub - INFO - Registered 36 tools for session ad2d9412-e00f-4fae-9f47-a7f4ac2d2cbf
+2026-12-08 15:28:24,872 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:28:24,872 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:28:25,299 - transport.plugin_hub - INFO - Plugin session ad2d9412-e00f-4fae-9f47-a7f4ac2d2cbf disconnected (1005)
+INFO:     127.0.0.1:58968 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:28:27,455 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:28:27,878 - transport.plugin_hub - INFO - Registered 36 tools for session 09507b1a-36e3-411b-afea-b0dc16e7db85
+2026-12-08 15:28:27,879 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:28:27,879 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58965 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59039 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59039 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:29:01,697 - transport.plugin_hub - INFO - Plugin session 09507b1a-36e3-411b-afea-b0dc16e7db85 disconnected (1005)
+INFO:     127.0.0.1:51872 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:29:04,343 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:29:04,373 - transport.plugin_hub - INFO - Registered 36 tools for session 3f904637-d248-4115-af16-3a723d53e95c
+2026-12-08 15:29:04,373 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:29:04,373 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:51873 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51873 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51873 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:30:48,522 - transport.plugin_hub - INFO - Plugin session 3f904637-d248-4115-af16-3a723d53e95c disconnected (1005)
+INFO:     127.0.0.1:53993 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:30:51,123 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:30:51,175 - transport.plugin_hub - INFO - Registered 36 tools for session b73493d8-2296-4bd4-aa75-227fde6d18c6
+2026-12-08 15:30:51,176 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:30:51,176 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:53994 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53994 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53994 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:30:53,910 - transport.plugin_hub - INFO - Plugin session b73493d8-2296-4bd4-aa75-227fde6d18c6 disconnected (1005)
+INFO:     127.0.0.1:54003 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:30:56,558 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:30:56,588 - transport.plugin_hub - INFO - Registered 36 tools for session ac08b219-b27a-475f-8554-adfc308a34b8
+2026-12-08 15:30:56,588 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:30:56,589 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:54004 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54004 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54004 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:32:49,307 - transport.plugin_hub - INFO - Plugin session ac08b219-b27a-475f-8554-adfc308a34b8 disconnected (1005)
+INFO:     127.0.0.1:50076 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:32:51,970 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:32:52,005 - transport.plugin_hub - INFO - Registered 36 tools for session a95b28bf-6202-43b5-8d51-565710c441c2
+2026-12-08 15:32:52,005 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:32:52,005 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:50077 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50077 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50077 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49942 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49942 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:33:28,007 - transport.plugin_hub - INFO - Plugin session a95b28bf-6202-43b5-8d51-565710c441c2 disconnected (1005)
+INFO:     127.0.0.1:49955 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:33:29,864 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:33:30,274 - transport.plugin_hub - INFO - Registered 36 tools for session 8263dff1-c9f2-4c54-a689-b40078e6e150
+2026-12-08 15:33:30,274 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:33:30,275 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:49957 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49957 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49957 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50073 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:34:23,626 - transport.plugin_hub - INFO - Plugin session 8263dff1-c9f2-4c54-a689-b40078e6e150 disconnected (1005)
+INFO:     127.0.0.1:63160 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:34:25,829 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:34:25,865 - transport.plugin_hub - INFO - Registered 36 tools for session 534617fe-3908-4f49-99c6-5ef37c5918ad
+2026-12-08 15:34:25,865 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:34:25,865 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 15:34:26,469 - transport.plugin_hub - INFO - Plugin session 534617fe-3908-4f49-99c6-5ef37c5918ad disconnected (1005)
+INFO:     127.0.0.1:63164 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 15:34:29,091 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 15:34:29,121 - transport.plugin_hub - INFO - Registered 36 tools for session d80133ef-63a0-4e1b-a452-41c1dd7378cc
+2026-12-08 15:34:29,121 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 15:34:29,122 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64173 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64173 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64173 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53446 - "POST /mcp HTTP/1.1" 200 OK
+2026-12-08 16:00:52,542 - transport.plugin_hub - INFO - Plugin session d80133ef-63a0-4e1b-a452-41c1dd7378cc disconnected (1005)
+INFO:     127.0.0.1:54644 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 16:04:39,856 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 16:04:40,075 - transport.plugin_hub - INFO - Registered 36 tools for session 7574b361-0520-4685-b6c2-b0eb2ae765ef
+2026-12-08 16:04:40,075 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 16:04:40,075 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+2026-12-08 16:04:56,144 - transport.plugin_hub - INFO - Plugin session 7574b361-0520-4685-b6c2-b0eb2ae765ef disconnected (1005)
+INFO:     127.0.0.1:51257 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-12-08 16:04:58,840 - transport.plugin_hub - INFO - Plugin registered: gamedewwy (8db6846b9a83cdf0)
+2026-12-08 16:04:58,871 - transport.plugin_hub - INFO - Registered 36 tools for session 1e327d36-56d7-4696-8aaa-6e4b9cbf2d20
+2026-12-08 16:04:58,871 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-12-08 16:04:58,871 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+2026-12-08 16:05:02,636 - transport.plugin_hub - INFO - Plugin session 1e327d36-56d7-4696-8aaa-6e4b9cbf2d20 disconnected (1005)
+2026-12-08 16:16:48,512 - mcp.server.streamable_http_manager - INFO - Session 7abc3ebe4ccd473ca86870f989653b63 idle timeout
+2026-12-08 16:16:48,512 - mcp.server.streamable_http - INFO - Terminating session: 7abc3ebe4ccd473ca86870f989653b63
