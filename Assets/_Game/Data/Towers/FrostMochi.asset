@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5290067d1295179479276dfb01497486, type: 3}
+  m_Name: FrostMochi
+  m_EditorClassIdentifier: Assembly-CSharp::ItsCatTime.Data.TowerDefinition
+  kind: 2
+  displayName: Frost Mochi
+  role: Controller
+  description: A chubby snow cat whose icy breath slows every human in a small area.
+  extraLabel: Slow
+  specialName: Deep Freeze
+  specialDescription: Every third breath freezes the target solid for a moment.
+  placeCost: 70
+  accentColor: {r: 0.45, g: 0.85, b: 1, a: 1}
+  tiers:
+  - upgradeCost: 0
+    damage: 4
+    range: 3.3
+    fireRate: 0.8
+    extra: 0.6
+  - upgradeCost: 50
+    damage: 6
+    range: 3.5
+    fireRate: 0.9
+    extra: 0.52
+  - upgradeCost: 80
+    damage: 8
+    range: 3.75
+    fireRate: 1
+    extra: 0.45
+  - upgradeCost: 130
+    damage: 11
+    range: 4
+    fireRate: 1.1
+    extra: 0.38

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a38d836426adc848b0f11023ca7f2c5, type: 3}
+  m_Name: Vet
+  m_EditorClassIdentifier: Assembly-CSharp::ItsCatTime.Data.EnemyDefinition
+  kind: 3
+  displayName: Vet
+  description: Heals nearby humans every second.
+  maxHp: 24
+  moveSpeed: 2.05
+  armor: 0
+  rewardPoints: 9
+  baseDamage: 1
+  healRadius: 2.6
+  healPerSecond: 6
+  stealth: 0
+  slowResist: 0
+  isBoss: 0
+  spawnKidsOnDeath: 0
+  skinColor: {r: 0.95, g: 0.8, b: 0.7, a: 1}
+  outfitColor: {r: 0.97, g: 0.97, b: 0.97, a: 1}

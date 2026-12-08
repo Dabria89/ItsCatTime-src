@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a38d836426adc848b0f11023ca7f2c5, type: 3}
+  m_Name: DogCatcher
+  m_EditorClassIdentifier: Assembly-CSharp::ItsCatTime.Data.EnemyDefinition
+  kind: 5
+  displayName: Dog Catcher
+  description: Tough, slow, and resists slows and freezes.
+  maxHp: 60
+  moveSpeed: 1.4
+  armor: 2
+  rewardPoints: 14
+  baseDamage: 2
+  healRadius: 0
+  healPerSecond: 0
+  stealth: 0
+  slowResist: 1
+  isBoss: 0
+  spawnKidsOnDeath: 0
+  skinColor: {r: 0.9, g: 0.74, b: 0.6, a: 1}
+  outfitColor: {r: 0.95, g: 0.55, b: 0.2, a: 1}

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5290067d1295179479276dfb01497486, type: 3}
+  m_Name: BoomBoom
+  m_EditorClassIdentifier: Assembly-CSharp::ItsCatTime.Data.TowerDefinition
+  kind: 3
+  displayName: Boom Boom
+  role: Demolition
+  description: Goggles on, fuse lit. Hurls fish bombs that blast whole crowds.
+  extraLabel: Blast
+  specialName: Mega Fish
+  specialDescription: Bigger explosions that shake the whole street.
+  placeCost: 90
+  accentColor: {r: 1, g: 0.55, b: 0.15, a: 1}
+  tiers:
+  - upgradeCost: 0
+    damage: 20
+    range: 3.4
+    fireRate: 0.42
+    extra: 1.15
+  - upgradeCost: 65
+    damage: 27
+    range: 3.6
+    fireRate: 0.46
+    extra: 1.3
+  - upgradeCost: 100
+    damage: 35
+    range: 3.8
+    fireRate: 0.5
+    extra: 1.45
+  - upgradeCost: 160
+    damage: 46
+    range: 4
+    fireRate: 0.55
+    extra: 1.9
