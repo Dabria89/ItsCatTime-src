@@ -102,6 +102,9 @@ crashlytics-build.properties
 # --- เก็บไว้ช่วยเปิดด้วย Visual Studio / Rider (เล็ก ไม่ใช่ cache) ---
 !.vsconfig
 
+# แผนผังเกม (สร้าง PDF ในเครื่องจาก generate_game_diagram.py)
+/diagram/
+
 # --- อย่าเอาขึ้น repo ---
 .env
 .env.*
